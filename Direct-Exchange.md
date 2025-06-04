@@ -15,6 +15,9 @@ messageObservable.Subscribe(message => Console.WriteLine(message));
 ```csharp
 var messageClientService = serviceProvider.GetRequiredService<IMessageClientBaseService>();
 var exchangeConfiguration = new DirectExchangeConfiguration("DirectQueue", "AnExchange", "SomeRouting");
-await messageClientService.PushAsync("Primary","A message to be sent",exchangeConfiguration);
+await messageClientService.PushAsync("Primary", "A message to be sent", exchangeConfiguration);
 ```
 
+
+Results: 
+When the Micro Service B pushes the message, a new line will be written in the Console of Micro Service A with the content as "A message to be sent"
