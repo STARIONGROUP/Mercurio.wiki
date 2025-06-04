@@ -34,8 +34,4 @@ serviceCollection.AddRabbitMqConnectionProvider()
         return connectionFactory;
     })
     .WithDefaultJsonMessageSerializer();
-
-var serviceProvider = serviceCollection.BuildServiceProvider();
-var connectionProvider = serviceProvider.GetRequiredService<IRabbitMqConnectionProvider>();
-var primaryConnection = await  connectionProvider.GetConnectionAsync("Primary");
 ```
