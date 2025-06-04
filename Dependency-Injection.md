@@ -7,7 +7,8 @@ Mercurio provides couple of extension methods for the _IServiceCollection_ inter
 
 ### Code Example
 
-The following example show how to use extension methods for the _IServiceCollection_. It registers the _IRabbitMqConnectionProvider_ with 2 differents _ConnnectionFactory_. It also register the default _JsonMessageSerializerService_ to be use for message (de)serialization.
+The following example show how to use extension methods for the _IServiceCollection_. It registers the _IRabbitMqConnectionProvider_ with 2 differents _ConnnectionFactory_. It also register the default _JsonMessageSerializerService_ to be use for message (de)serialization.  
+It also register the default _MessageClientService_ as _IMessageClientBaseService_.
 
 ```csharp
 var serviceCollection = new ServiceCollection();
@@ -34,4 +35,6 @@ serviceCollection.AddRabbitMqConnectionProvider()
         return connectionFactory;
     })
     .WithDefaultJsonMessageSerializer();
+
+serviceCollection.AddSingleton<IMessageClientBaseService, MessageClientService>();
 ```
