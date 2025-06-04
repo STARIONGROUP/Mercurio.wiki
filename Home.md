@@ -3,4 +3,4 @@ It also eases the setup of ConnectionFactory and also to register multiple Conne
 
 The wiki will provide information about core functionalities of the library with code snippets per supported exchange type.
 
-Notes: Each code example for exchange type will expect to have at least 2 micro-services (A and B) that used the code provided in the [Dependency Injection](https://github.com/STARIONGROUP/Mercurio/wiki/Dependency-Injection) to register required services.
+Notes: Each code example for exchange type will expect to have at least 2 micro-services (A and B) that used the code provided in the [Dependency Injection](https://github.com/STARIONGROUP/Mercurio/wiki/Dependency-Injection) to register required services. Moreover, it uses an _IServiceProvider_ but it could directly be injected from the **DI**
