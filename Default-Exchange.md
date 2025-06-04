@@ -1,4 +1,4 @@
-## Exchange Explaination 
+## Exchange Explanation 
 The default exchange is a direct exchange that has several special properties:
 
 * It always exists (is pre-declared)
