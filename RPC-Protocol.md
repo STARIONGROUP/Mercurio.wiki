@@ -26,5 +26,5 @@ var observable = await rpcClientService.SendRequestAsync("Primary", "rpc_request
 observable.Subscribe(response => Console.WriteLine(response));
 ```
 
-Results: 
+**Results:**  
 When the Micro Service B pushes the message, the RPC server will apply a "ToString()" operation on the received _int_ value and response to the client with the _string_ representation. A new line will be written in the Console of Micro Service B with the content as "41".
