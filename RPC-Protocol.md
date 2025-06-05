@@ -1,7 +1,8 @@
 ## Protocol Explanation
 Request/reply, often called RPC, is a popular pattern to implement with a messaging broker like RabbitMQ. One of the popular use cases is a microservices based architecture where one service requests data from another service.
 
-A complete documentation is available [here](https://www.rabbitmq.com/docs/local-random-exchange).
+A complete documentation is available [here](https://www.rabbitmq.com/docs/local-random-exchange).  
+Note that RabbitMQ version 4.0 is the minimal version that supports the RPC protocol.
 
 ## Code Example
 On following example, _IRpcServerService_ and _IRpcCleintService<T>_ will be used. No extension method for the _IServiceCollection_ is available so it will be required to register them at startup.
