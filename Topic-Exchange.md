@@ -29,5 +29,5 @@ await messageClientService.PushAsync("Primary", "A message to be sent", pushExch
 ```
 
 
-Results: 
+**Results:**  
 When the Micro Service B pushes the message, a new line will be written in the Console of Micro Service B with the content as "A message to be sent"
