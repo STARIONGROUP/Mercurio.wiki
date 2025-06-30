@@ -1,6 +1,7 @@
 ## Mercurio
 1. [[Home]]
 1. [[Dependency Injection|Dependency-Injection]]
+1. [[Channel Reuse and Connection Management|channel]]
 
 ## Exchange Types
 1. [[Direct Exchange|Direct-Exchange]]
